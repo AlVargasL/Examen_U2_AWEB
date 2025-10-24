@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Gestión de Mascotas en Adopción</title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Gestión de Mascotas en Adopción</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Animales</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Adopciones</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Candidatos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<p></p>
+
+    <div class="container text-end">
+  <div class="row">
+    <div class="col-10">
+      <input type="text">
+    </div>
+    <div class="col-2">
+      <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Registrar Mascota
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Registrar Mascota</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>
+            <label for="inpName">Nombre:</label>
+            <input type="text" name="inpName" id="inpName" placeholder="Burbuja">
+        </p>
+        <p>
+            <label for="inpAnimal">Animal:</label>
+            <input type="text" name="inpAnimal" id="inpAnimal" placeholder="Gata">
+        </p>
+        <p>
+            <label for="inpAge">Edad:</label>
+            <input type="text" name="inpAge" id="inpAge" placeholder="2 años">
+        </p>
+        <p>
+            <label for="inpRaza">Raza:</label>
+            <input type="text" name="inpRaza" id="inpRaza" placeholder="Siames">
+        </p>
+        <p>
+            <label for="inpEstado">Estado:</label>
+            <input type="text" name="inpEstado" id="inpEstado" placeholder="Disponible">
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="btnClose" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary" id="btnSave">Guardar</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+
+<p></p>
+
+    <div class="container">
+        <table class="table table-striped table-bordered">
+  <thead>
+    <tr>
+      <th scope="col">No.</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Animal</th>
+      <th scope="col">Edad</th>
+      <th scope="col">Raza</th>
+      <th scope="col">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Silvestre</td>
+      <td>Gata</td>
+      <td>2 años</td>
+      <td>Esmoquin</td>
+      <td>Adoptada</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Sylvie</td>
+      <td>Gata</td>
+      <td>2 años</td>
+      <td>Siames</td>
+      <td>Adoptada</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Doki</td>
+      <td>Perro</td>
+      <td>3 años</td>
+      <td>Golden retriever</td>
+      <td>Adoptado</td>
+    </tr>
+    <tr>
+        <th scope="row">4</th>
+      <td>Loki</td>
+      <td>Gato</td>
+      <td>3 años</td>
+      <td>Siames</td>
+      <td>Disponible</td>
+    </tr>
+    <tr>
+        <th scope="row">5</th>
+      <td>Drako</td>
+      <td>Perro</td>
+      <td>1 años</td>
+      <td>Bullmastiff</td>
+      <td>Disponible</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
